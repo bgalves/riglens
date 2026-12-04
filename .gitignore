@@ -1,0 +1,49 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+.venv3*/
+venv/
+
+# Build artefacts
+build/
+dist/
+release/
+publish/
+*.spec.bak
+
+# Logs and local state
+*.log
+*.ini
+!docs/**/*.ini
+
+# Local captures and dumps (may contain screen/desktop data)
+docs/screens/
+docs/*.png
+captures/
+probe-*.txt
+
+# Third-party installers / debug symbols are not distributed here
+vendor/**/*.exe
+vendor/**/*.pdb
+vendor/**/*.xml
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
